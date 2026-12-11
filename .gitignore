@@ -1,0 +1,12 @@
+# 사용자가 해설서 PDF로 만드는 참고 자료(저작권 문제로 커밋하지 않음)
+plugins/matchum/skills/matchum/references/local/
+*.pdf
+
+# 빌드 결과
+dist/
+*.skill
+
+# 기타
+__pycache__/
+.DS_Store
+*.zip

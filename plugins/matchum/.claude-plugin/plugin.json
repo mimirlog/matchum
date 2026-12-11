@@ -1,0 +1,11 @@
+{
+  "name": "matchum",
+  "version": "1.0.0",
+  "description": "한글 맞춤법·표준어 규정·문장 부호에 맞춰 한국어 글을 작성하고, 근거 조항과 함께 검수한다.",
+  "author": {
+    "name": "mimirlog"
+  },
+  "repository": "https://github.com/mimirlog/matchum",
+  "license": "MIT",
+  "keywords": ["korean", "orthography", "spelling", "proofreading", "한글 맞춤법", "띄어쓰기", "문장 부호"]
+}

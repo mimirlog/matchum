@@ -1,0 +1,17 @@
+{
+  "name": "matchum",
+  "owner": {
+    "name": "mimirlog"
+  },
+  "metadata": {
+    "description": "국립국어원 어문 규범에 맞춰 한국어 글을 쓰고 검수하는 Claude 스킬"
+  },
+  "plugins": [
+    {
+      "name": "matchum",
+      "source": "./plugins/matchum",
+      "description": "한글 맞춤법·표준어 규정·문장 부호에 맞춰 한국어 글을 작성하고, 근거 조항과 함께 검수한다.",
+      "version": "1.0.0"
+    }
+  ]
+}
